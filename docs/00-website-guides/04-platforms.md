@@ -5,6 +5,8 @@ description: "Practical BotStacks guidance for website owners: choose your websi
 ---
 
 ## Prepare your website for an assistant
+You can add a BotStacks assistant to websites built on these platforms: Wix, Webflow, Squarespace and Bubble. GoDaddy Airo is still being evaluated.
+
 Choose the guide for the site you maintain. These guides cover content, placement, and verification. They do not promise a native integration or a particular plan's custom-code access.
 
 - [Wix: service and booking questions](/website-guides/wix)
